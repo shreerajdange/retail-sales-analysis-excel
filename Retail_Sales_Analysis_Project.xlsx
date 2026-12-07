@@ -1,8 +1,6 @@
 # Retail Sales Analysis & Dashboard (Excel)
 
-Excel project that cleans a messy retail sales dataset (BrandX India, 5,171 rows) and turns it into an analysis and dashboard.
-
-![Dashboard](image.png)
+Excel project that cleans a messy retail sales dataset and turns it into an analysis and dashboard.
 
 ## What I did
 - **Cleaned the data:** removed 50 duplicate rows, standardised category, segment and city names, converted text-formatted numbers, recovered missing city and revenue values.
